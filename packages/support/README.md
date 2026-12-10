@@ -7,7 +7,7 @@
 <a href="https://packagist.org/packages/laravel-interaction/support"><img src="https://poser.pugx.org/laravel-interaction/support/license" alt="License"></a>
 </p>
 
-> **Requires [PHP 8.0+](https://php.net/releases/)**
+> **Requires [PHP 8.2+](https://php.net/releases/)**
 
 Require Laravel Interaction Support package using [Composer](https://getcomposer.org):
 

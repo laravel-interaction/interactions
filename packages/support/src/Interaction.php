@@ -28,9 +28,8 @@ class Interaction
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisorMap
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public static function numberForHumans(
         float|int $number,
