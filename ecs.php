@@ -14,5 +14,4 @@ return ECSConfig::configure()
     ])
     ->withPaths(
         [__DIR__ . '/packages', __DIR__ . '/ecs.php', __DIR__ . '/monorepo-builder.php', __DIR__ . '/rector.php']
-    )
-;
+    );
