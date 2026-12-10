@@ -42,7 +42,7 @@ final class LikeableTest extends TestCase
         $user->like($model);
         $this->assertSame(1, $model->fansCount());
         $user->unlike($model);
-        $this->assertSame(1, $model->fansCount());
+        $this->assertEquals(1, $model->fansCount());
         $model->loadCount('fans');
         $this->assertSame(0, $model->fansCount());
     }

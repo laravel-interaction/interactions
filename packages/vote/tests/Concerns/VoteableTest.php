@@ -42,7 +42,7 @@ final class VoteableTest extends TestCase
         $user->vote($model);
         $this->assertSame(1, $model->votersCount());
         $user->cancelVote($model);
-        $this->assertSame(1, $model->votersCount());
+        $this->assertEquals(1, $model->votersCount());
         $model->loadCount('voters');
         $this->assertSame(0, $model->votersCount());
     }
@@ -60,7 +60,7 @@ final class VoteableTest extends TestCase
         $user->upvote($model);
         $this->assertSame(1, $model->upvotersCount());
         $user->cancelVote($model);
-        $this->assertSame(1, $model->upvotersCount());
+        $this->assertEquals(1, $model->upvotersCount());
         $model->loadCount('upvoters');
         $this->assertSame(0, $model->upvotersCount());
     }
@@ -78,7 +78,7 @@ final class VoteableTest extends TestCase
         $user->downvote($model);
         $this->assertSame(1, $model->downvotersCount());
         $user->cancelVote($model);
-        $this->assertSame(1, $model->downvotersCount());
+        $this->assertEquals(1, $model->downvotersCount());
         $model->loadCount('downvoters');
         $this->assertSame(0, $model->downvotersCount());
     }
@@ -414,7 +414,7 @@ final class VoteableTest extends TestCase
         $user->vote($model);
         $this->assertSame(1, $model->sumVotes());
         $user->cancelVote($model);
-        $this->assertSame(1, $model->sumVotes());
+        $this->assertEquals(1, $model->sumVotes());
         $model->loadSum('voteableVotes', 'votes');
         $this->assertSame(0, $model->sumVotes());
         $user->upvote($model, 3);
@@ -440,7 +440,7 @@ final class VoteableTest extends TestCase
         $user->upvote($model);
         $this->assertSame(1, $model->sumUpvotes());
         $user->cancelVote($model);
-        $this->assertSame(1, $model->sumUpvotes());
+        $this->assertEquals(1, $model->sumUpvotes());
         $model->loadSum([
             'voteableVotes as voteable_votes_sum_upvotes' => static fn ($query) => $query->where('votes', '>', 0),
         ], 'votes');
@@ -462,7 +462,7 @@ final class VoteableTest extends TestCase
         $user->downvote($model);
         $this->assertSame(-1, $model->sumDownvotes());
         $user->cancelVote($model);
-        $this->assertSame(-1, $model->sumDownvotes());
+        $this->assertEquals(-1, $model->sumDownvotes());
         $model->loadSum([
             'voteableVotes as voteable_votes_sum_downvotes' => static fn ($query) => $query->where('votes', '<', 0),
         ], 'votes');

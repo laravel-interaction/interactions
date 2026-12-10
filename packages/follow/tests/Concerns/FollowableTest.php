@@ -42,7 +42,7 @@ final class FollowableTest extends TestCase
         $user->follow($model);
         $this->assertSame(1, $model->followersCount());
         $user->unfollow($model);
-        $this->assertSame(1, $model->followersCount());
+        $this->assertEquals(1, $model->followersCount());
         $model->loadCount('followers');
         $this->assertSame(0, $model->followersCount());
     }

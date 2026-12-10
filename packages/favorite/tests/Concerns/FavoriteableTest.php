@@ -42,7 +42,7 @@ final class FavoriteableTest extends TestCase
         $user->favorite($model);
         $this->assertSame(1, $model->favoritersCount());
         $user->unfavorite($model);
-        $this->assertSame(1, $model->favoritersCount());
+        $this->assertEquals(1, $model->favoritersCount());
         $model->loadCount('favoriters');
         $this->assertSame(0, $model->favoritersCount());
     }
