@@ -27,4 +27,4 @@ parameters:
         - '#Unable to resolve the template type TRelatedModel in call to method Illuminate\\Database\\Eloquent\\Model::morphedByMany\(\)#'
         - '#Parameter \#1 \$related of method Illuminate\\Database\\Eloquent\\Model::morphedByMany\(\) expects class-string<Illuminate\\Database\\Eloquent\\Model>, string given.#'
         - '#Parameter \#1 \$value of static method Illuminate\\Database\\Connection::raw\(\) expects float\|int\|literal-string, non-falsy-string given.#'
-        - '#Call to method PHPUnit\\Framework\\Assert::assertSame\(\) with 1 and 1 will always evaluate to true.#'
+        - '#Call to method PHPUnit\\Framework\\Assert::assertSame\(\) with (.*) and (.*) will always evaluate to true.#'
