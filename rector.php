@@ -17,7 +17,6 @@ use \Rector\Config\RectorConfig;
         __DIR__ . '/vendor/symplify/easy-coding-standard/vendor/autoload.php',
         __DIR__ . '/vendor/larastan/larastan/bootstrap.php',
     ])
-    ->withSkip([RenameParamToMatchTypeRector::class])
     ->withPaths(
         [__DIR__ . '/packages', __DIR__ . '/ecs.php', __DIR__ . '/monorepo-builder.php', __DIR__ . '/rector.php']
     );
