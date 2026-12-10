@@ -42,7 +42,7 @@ final class BlockableTest extends TestCase
         $user->block($model);
         $this->assertSame(1, $model->blockersCount());
         $user->unblock($model);
-        $this->assertEquals(1, $model->blockersCount());
+        $this->assertSame(1, $model->blockersCount());
         $model->loadCount('blockers');
         $this->assertSame(0, $model->blockersCount());
     }

@@ -42,7 +42,7 @@ final class RatableTest extends TestCase
         $user->rate($model);
         $this->assertSame(1, $model->ratersCount());
         $user->unrate($model);
-        $this->assertEquals(1, $model->ratersCount());
+        $this->assertSame(1, $model->ratersCount());
         $model->loadCount('raters');
         $this->assertSame(0, $model->ratersCount());
         $user->rate($model);
@@ -279,7 +279,7 @@ final class RatableTest extends TestCase
         $user->rate($model);
         $this->assertSame('2', $model->sumRatingForHumans());
         $user->rate($model);
-        $this->assertEquals('2', $model->sumRatingForHumans());
+        $this->assertSame('2', $model->sumRatingForHumans());
         $model->offsetUnset('ratable_ratings_sum_rating');
         $this->assertSame('3', $model->sumRatingForHumans());
     }

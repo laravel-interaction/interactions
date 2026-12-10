@@ -42,7 +42,7 @@ final class BookmarkableTest extends TestCase
         $user->bookmark($model);
         $this->assertSame(1, $model->bookmarkersCount());
         $user->unbookmark($model);
-        $this->assertEquals(1, $model->bookmarkersCount());
+        $this->assertSame(1, $model->bookmarkersCount());
         $model->loadCount('bookmarkers');
         $this->assertSame(0, $model->bookmarkersCount());
     }

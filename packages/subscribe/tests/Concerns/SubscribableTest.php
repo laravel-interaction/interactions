@@ -42,7 +42,7 @@ final class SubscribableTest extends TestCase
         $user->subscribe($model);
         $this->assertSame(1, $model->subscribersCount());
         $user->unsubscribe($model);
-        $this->assertEquals(1, $model->subscribersCount());
+        $this->assertSame(1, $model->subscribersCount());
         $model->loadCount('subscribers');
         $this->assertSame(0, $model->subscribersCount());
     }

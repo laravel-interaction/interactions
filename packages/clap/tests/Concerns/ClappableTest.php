@@ -42,7 +42,7 @@ final class ClappableTest extends TestCase
         $user->clap($model);
         $this->assertSame(1, $model->clappersCount());
         $user->unclap($model);
-        $this->assertEquals(1, $model->clappersCount());
+        $this->assertSame(1, $model->clappersCount());
         $model->loadCount('clappers');
         $this->assertSame(0, $model->clappersCount());
         $user->clap($model);
@@ -212,7 +212,7 @@ final class ClappableTest extends TestCase
         $user->clap($model);
         $this->assertSame(2, $model->clappableApplauseCount());
         $user->clap($model);
-        $this->assertEquals(2, $model->clappableApplauseCount());
+        $this->assertSame(2, $model->clappableApplauseCount());
         $model->loadCount('clappableApplause');
         $this->assertSame(3, $model->clappableApplauseCount());
     }
